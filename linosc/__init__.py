@@ -1,1 +1,0 @@
-"""LinOsc Python package."""
